@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6e6e6">
+  <title>Sherif & Mona | Engagement Invitation</title>
+  <meta name="description" content="You are invited to celebrate our engagement. Friday, 8 January 2027, 7:00 PM.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sherif &amp; Mona">
+  <meta property="og:title" content="Sherif &amp; Mona | Engagement Invitation">
+  <meta property="og:description" content="You are invited to celebrate our engagement. Tap to open your invitation.">
+  <meta property="og:url" content="https://sherif-khourshed.github.io/Sherif-Engagement-v2/">
+  <meta property="og:image" content="https://sherif-khourshed.github.io/Sherif-Engagement-v2/preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pink satin envelope with a bow and the names Sherif and Mona">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sherif &amp; Mona | Engagement Invitation">
+  <meta name="twitter:description" content="You are invited to celebrate our engagement. Tap to open your invitation.">
+  <meta name="twitter:image" content="https://sherif-khourshed.github.io/Sherif-Engagement-v2/preview.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="scene">
+    <section class="reel" id="reel" aria-label="Engagement invitation">
+      <div class="reel-screen">
+        <p class="caption">You are invited to celebrate our engagement <span aria-hidden="true">🤍</span></p>
+
+        <div class="envelope-stage" id="envelopeStage">
+          <button class="envelope" id="envelope" type="button" aria-label="Tap to open the invitation">
+            <span class="env-back"></span>
+            <span class="env-card">
+              <span class="env-card-names">Sherif <em>&amp;</em> Mona</span>
+            </span>
+            <span class="env-pocket env-pocket-l"></span>
+            <span class="env-pocket env-pocket-r"></span>
+            <span class="env-pocket env-pocket-b"></span>
+            <span class="env-flap"></span>
+            <span class="bow" aria-hidden="true">
+              <span class="tail tail-l"></span>
+              <span class="tail tail-r"></span>
+              <span class="loop loop-l"></span>
+              <span class="loop loop-r"></span>
+              <span class="knot"></span>
+            </span>
+          </button>
+          <p class="tap-hint" id="tapHint">Tap to open</p>
+        </div>
+
+        <div class="invitation" id="invitation" tabindex="-1" aria-hidden="true">
+          <article class="panel panel-welcome" data-panel="0">
+            <div class="floral-frame">
+              <span class="flower flower-a">✿</span>
+              <span class="flower flower-b">❀</span>
+              <span class="flower flower-c">✿</span>
+              <span class="flower flower-d">❀</span>
+              <span class="flower flower-e">✿</span>
+            </div>
+            <div class="copy">
+              <p class="eyebrow reveal" style="--d:100">WE ARE ENGAGED</p>
+              <h1 class="reveal" style="--d:300">Sherif <small>&amp;</small> Mona</h1>
+              <p class="invitation-line reveal" style="--d:600">Together with our families,<br>we invite you to celebrate</p>
+            </div>
+            <p class="swipe-hint reveal" style="--d:1200">Swipe up <span aria-hidden="true">&#8963;</span></p>
+          </article>
+
+          <article class="panel panel-details" data-panel="1">
+            <div class="floral-frame">
+              <span class="flower flower-a">✿</span>
+              <span class="flower flower-b">❀</span>
+              <span class="flower flower-c">✿</span>
+              <span class="flower flower-d">❀</span>
+              <span class="flower flower-e">✿</span>
+            </div>
+            <div class="copy">
+              <p class="eyebrow reveal" style="--d:100">SAVE THE DATE</p>
+              <h2 class="reveal" style="--d:300">Sherif <small>&amp;</small> Mona</h2>
+              <div class="date-lockup reveal" style="--d:600">
+                <span>FRIDAY</span>
+                <strong>08</strong>
+                <span>JAN 2027</span>
+              </div>
+              <p class="time reveal" style="--d:900">7:00 PM</p>
+              <p class="venue reveal" style="--d:1100">Bride's Home</p>
+            </div>
+          </article>
+
+          <article class="panel panel-countdown" data-panel="2">
+            <div class="floral-frame">
+              <span class="flower flower-a">✿</span>
+              <span class="flower flower-b">❀</span>
+              <span class="flower flower-c">✿</span>
+              <span class="flower flower-d">❀</span>
+              <span class="flower flower-e">✿</span>
+            </div>
+            <div class="copy">
+              <p class="eyebrow reveal" style="--d:100">COUNTDOWN</p>
+              <div class="countdown" aria-live="off">
+                <div class="reveal" style="--d:300"><strong id="days">00</strong><span>Days</span></div>
+                <div class="reveal" style="--d:450"><strong id="hours">00</strong><span>Hours</span></div>
+                <div class="reveal" style="--d:600"><strong id="minutes">00</strong><span>Mins</span></div>
+                <div class="reveal" style="--d:750"><strong id="seconds">00</strong><span>Secs</span></div>
+              </div>
+              <p class="save-date reveal" style="--d:1000">We can't wait to celebrate with you</p>
+            </div>
+          </article>
+        </div>
+
+        <nav class="dots" id="dots" aria-label="Invitation pages">
+          <button class="dot active" type="button" aria-label="Welcome"></button>
+          <button class="dot" type="button" aria-label="Event details"></button>
+          <button class="dot" type="button" aria-label="Countdown"></button>
+        </nav>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
