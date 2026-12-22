@@ -23,10 +23,17 @@
   <meta name="twitter:image" content="https://sherif-khourshed.github.io/Sherif-Engagement-v2/preview.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&family=Italiana&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&family=Great+Vibes&family=Italiana&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="heart" viewBox="0 0 24 22">
+        <path d="M12 20.5C12 20.5 2.2 14.3 2.2 7.8C2.2 4.7 4.5 2.6 7.3 2.6C9.3 2.6 11 3.7 12 5.5C13 3.7 14.7 2.6 16.7 2.6C19.5 2.6 21.8 4.7 21.8 7.8C21.8 14.3 12 20.5 12 20.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
   <main class="scene">
     <section class="reel" id="reel" aria-label="Engagement invitation">
       <div class="reel-screen">
@@ -36,7 +43,7 @@
           <button class="envelope" id="envelope" type="button" aria-label="Tap to open the invitation">
             <span class="env-back"></span>
             <span class="env-card">
-              <span class="env-card-names">Sherif <em>&amp;</em> Mona</span>
+              <span class="env-card-names">Sherif <em>and</em> Mona</span>
             </span>
             <span class="env-pocket env-pocket-l"></span>
             <span class="env-pocket env-pocket-r"></span>
@@ -61,13 +68,22 @@
               <span class="flower flower-c">✿</span>
               <span class="flower flower-d">❀</span>
               <span class="flower flower-e">✿</span>
+              <svg class="fh fh1"><use href="#heart"/></svg>
+              <svg class="fh fh2"><use href="#heart"/></svg>
+              <svg class="fh fh3"><use href="#heart"/></svg>
+              <svg class="fh fh4"><use href="#heart"/></svg>
             </div>
             <div class="copy">
-              <p class="eyebrow reveal" style="--d:100">WE ARE ENGAGED</p>
-              <h1 class="reveal" style="--d:300">Sherif <small>&amp;</small> Mona</h1>
-              <p class="invitation-line reveal" style="--d:600">Together with our families,<br>we invite you to celebrate</p>
+              <div class="rings-wrap reveal" style="--d:100">
+                <img class="rings" src="rings.png" width="346" height="264" alt="Two wedding rings" decoding="async">
+                <i class="spark sp1"></i><i class="spark sp2"></i><i class="spark sp3"></i>
+              </div>
+              <p class="eyebrow reveal" style="--d:300">WE ARE ENGAGED</p>
+              <div class="heart-rule reveal" style="--d:450"><span></span><svg><use href="#heart"/></svg><span></span></div>
+              <h1 class="reveal" style="--d:650">Sherif <small>and</small> Mona</h1>
+              <p class="invitation-line reveal" style="--d:950">Together with our families,<br>we invite you to celebrate</p>
             </div>
-            <p class="swipe-hint reveal" style="--d:1200">Swipe up <span aria-hidden="true">&#8963;</span></p>
+            <p class="swipe-hint reveal" style="--d:1500">Swipe up <span aria-hidden="true">&#8963;</span></p>
           </article>
 
           <article class="panel panel-details" data-panel="1">
@@ -77,10 +93,14 @@
               <span class="flower flower-c">✿</span>
               <span class="flower flower-d">❀</span>
               <span class="flower flower-e">✿</span>
+              <svg class="fh fh1"><use href="#heart"/></svg>
+              <svg class="fh fh2"><use href="#heart"/></svg>
+              <svg class="fh fh3"><use href="#heart"/></svg>
+              <svg class="fh fh4"><use href="#heart"/></svg>
             </div>
             <div class="copy">
               <p class="eyebrow reveal" style="--d:100">SAVE THE DATE</p>
-              <h2 class="reveal" style="--d:300">Sherif <small>&amp;</small> Mona</h2>
+              <h2 class="reveal" style="--d:300">Sherif <small>and</small> Mona</h2>
               <div class="date-lockup reveal" style="--d:600">
                 <span>FRIDAY</span>
                 <strong>08</strong>
@@ -88,6 +108,7 @@
               </div>
               <p class="time reveal" style="--d:900">7:00 PM</p>
               <p class="venue reveal" style="--d:1100">Bride's Home</p>
+              <div class="heart-rule reveal" style="--d:1300"><span></span><svg><use href="#heart"/></svg><span></span></div>
             </div>
           </article>
 
@@ -98,6 +119,10 @@
               <span class="flower flower-c">✿</span>
               <span class="flower flower-d">❀</span>
               <span class="flower flower-e">✿</span>
+              <svg class="fh fh1"><use href="#heart"/></svg>
+              <svg class="fh fh2"><use href="#heart"/></svg>
+              <svg class="fh fh3"><use href="#heart"/></svg>
+              <svg class="fh fh4"><use href="#heart"/></svg>
             </div>
             <div class="copy">
               <p class="eyebrow reveal" style="--d:100">COUNTDOWN</p>
@@ -107,7 +132,8 @@
                 <div class="reveal" style="--d:600"><strong id="minutes">00</strong><span>Mins</span></div>
                 <div class="reveal" style="--d:750"><strong id="seconds">00</strong><span>Secs</span></div>
               </div>
-              <p class="save-date reveal" style="--d:1000">We can't wait to celebrate with you</p>
+              <div class="heart-rule reveal" style="--d:900"><span></span><svg><use href="#heart"/></svg><span></span></div>
+              <p class="save-date reveal" style="--d:1100">We can't wait to celebrate with you</p>
             </div>
           </article>
         </div>
