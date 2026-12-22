@@ -18,7 +18,11 @@ body {
   margin: 0;
   font-family: "DM Sans", sans-serif;
   color: var(--ink);
-  background: #1b1315;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(255,255,255,.75), rgba(255,255,255,0) 38%),
+    radial-gradient(circle at 84% 80%, rgba(255,255,255,.6), rgba(255,255,255,0) 40%),
+    repeating-linear-gradient(45deg, rgba(168,95,118,.05) 0 2px, transparent 2px 9px),
+    linear-gradient(135deg, #f4dfe4 0%, #fbeee9 50%, #ecd0d8 100%);
   overflow: hidden;
 }
 
@@ -38,6 +42,19 @@ body {
   overflow: hidden;
   background: var(--cream);
   -webkit-tap-highlight-color: transparent;
+}
+
+/* On laptops and tablets the column becomes a card floating on the page */
+@media (min-width: 601px) {
+  .reel {
+    height: min(94dvh, calc(100vw * 16 / 9));
+    width: min(100vw, calc(94dvh * 9 / 16));
+    border-radius: 28px;
+    box-shadow:
+      0 0 0 1px rgba(200,165,107,.45),
+      0 30px 70px rgba(120, 60, 80, .28),
+      0 8px 20px rgba(120, 60, 80, .15);
+  }
 }
 
 @media (max-width: 600px) and (max-aspect-ratio: 3 / 5) {
@@ -369,9 +386,9 @@ h1 small::after, h2 small::after { transform: scaleX(-1); }
 
 .rings-wrap {
   position: relative;
-  top: -7cqw;
+  top: -11cqw;
   width: 34cqw;
-  margin: -5cqw auto 1cqw;
+  margin: -5cqw auto -3cqw;
 }
 .rings {
   display: block;
