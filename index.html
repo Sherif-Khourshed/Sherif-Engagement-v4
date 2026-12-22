@@ -143,6 +143,22 @@
           <button class="dot" type="button" aria-label="Event details"></button>
           <button class="dot" type="button" aria-label="Countdown"></button>
         </nav>
+
+        <button class="music-btn" id="musicBtn" type="button" aria-label="Mute music" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="spk" d="M4 9.5v5h3.6L12 18.5v-13L7.6 9.5H4z"/>
+            <path class="wave w1" d="M15 9.2a4 4 0 0 1 0 5.6"/>
+            <path class="wave w2" d="M17.4 6.8a7.4 7.4 0 0 1 0 10.4"/>
+            <path class="slash" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/>
+          </svg>
+        </button>
+        <audio id="bgm" src="music.mp3" loop preload="none"></audio>
+
+        <button class="info-btn" id="infoBtn" type="button" aria-label="Music credits" aria-expanded="false" aria-controls="creditPop">i</button>
+        <div class="credit-pop" id="creditPop" role="group" aria-label="Music credits" hidden>
+          <p>&#9834; &ldquo;Canon in D Major&rdquo; by <a href="https://incompetech.com" target="_blank" rel="noopener">Kevin MacLeod</a> (incompetech.com)</p>
+          <p>Licensed under <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">Creative Commons: By Attribution 3.0</a></p>
+        </div>
       </div>
     </section>
   </main>
